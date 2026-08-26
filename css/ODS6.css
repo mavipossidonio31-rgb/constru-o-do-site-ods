@@ -1,0 +1,246 @@
+/* ==============================
+   CONFIGURAÇÕES GERAIS
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #e0f7fa, #f5ffff);
+    color: #12343b;
+    line-height: 1.6;
+}
+
+
+/* ==============================
+   CABEÇALHO
+================================ */
+
+header {
+    background: linear-gradient(135deg, #006994, #00a8cc, #00c6d7);
+    color: white;
+    padding: 30px 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.header-content {
+    max-width: 1100px;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.header-content img {
+    width: 150px;
+    height: 150px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    background-color: white;
+
+    padding: 8px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+
+    transition: transform 0.3s ease;
+}
+
+.header-content img:hover {
+    transform: scale(1.05) rotate(2deg);
+}
+
+.header-text {
+    text-align: left;
+}
+
+.header-text h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.header-text h1 a {
+    color: white;
+    text-decoration: none;
+}
+
+.header-text h1 a:hover {
+    text-decoration: underline;
+}
+
+.header-text p {
+    font-size: 20px;
+    opacity: 0.95;
+}
+
+
+/* ==============================
+   CONTEÚDO
+================================ */
+
+main {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+section {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px;
+}
+
+
+/* ==============================
+   CARDS
+================================ */
+
+article {
+    background-color: white;
+
+    padding: 30px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 8px 25px rgba(0, 105, 148, 0.12);
+
+    border-left: 6px solid #00a8cc;
+
+    transition: all 0.3s ease;
+}
+
+article:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 15px 30px rgba(0, 105, 148, 0.2);
+}
+
+article h2 {
+    color: #006994;
+
+    font-size: 25px;
+
+    margin-bottom: 15px;
+}
+
+article p {
+    font-size: 17px;
+    color: #38565d;
+}
+
+
+/* ==============================
+   LISTA
+================================ */
+
+article ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+article li {
+    background-color: #e8faff;
+
+    margin-bottom: 10px;
+
+    padding: 12px 15px;
+
+    border-radius: 10px;
+
+    color: #24545e;
+
+    transition: 0.3s;
+}
+
+article li:hover {
+    background-color: #c8f3fa;
+
+    transform: translateX(5px);
+}
+
+article li::before {
+    content: "💧";
+
+    margin-right: 10px;
+}
+
+
+/* ==============================
+   RODAPÉ
+================================ */
+
+footer {
+    background: #004d66;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 30px 20px;
+
+    margin-top: 60px;
+}
+
+footer p {
+    margin: 8px 0;
+}
+
+footer strong {
+    font-size: 18px;
+}
+
+footer a {
+    color: #80deea;
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+
+/* ==============================
+   RESPONSIVIDADE
+================================ */
+
+@media (max-width: 768px) {
+
+    .header-content {
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+    .header-text {
+        text-align: center;
+    }
+
+    .header-text h1 {
+        font-size: 28px;
+    }
+
+    .header-text p {
+        font-size: 17px;
+    }
+
+    section {
+        grid-template-columns: 1fr;
+    }
+
+    article {
+        padding: 25px;
+    }
+}
